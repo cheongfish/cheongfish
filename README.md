@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm cheongfish
 
-### AI Applied Engineer building LLM Services & Reliable Data Pipelines
+### Data Engineer building Reliable Data for AI Services
 
 </div>
 
@@ -10,11 +10,11 @@
 
 ## 🧩 About
 
-LLM을 실제 업무에서 쓰이는 서비스로 만드는 AI Applied Engineer입니다.  
-교육 서비스의 LLM API를 개발하고 운영했습니다.
+AI가 믿고 쓸 수 있는 데이터를 만드는 데이터 엔지니어입니다.  
+교육 서비스의 데이터 파이프라인을 구축하고 LLM API를 개발·운영했습니다.
 
-LLM의 답을 어떻게 검증하고 평가할지, AI 에이전트에게 일을 맡기면서도 사람이 어떻게 이해하고 판단할지에 관심이 있습니다.  
-이를 뒷받침하는 데이터 파이프라인과 인프라, 소프트웨어 아키텍처도 꾸준히 공부하고 있습니다.
+데이터가 맞는지 어떻게 검증할지, 어떤 데이터와 설명을 줘야 LLM이 정확히 답하는지에 관심이 있습니다.  
+요즘은 비정형 데이터 추출과 지식그래프를 공부하고 있습니다.
 
 ---
 
