@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm cheongfish
 
-### Data Engineer building Reliable Data for AI Services
+### AI Service Developer focused on Data Engineering
 
 </div>
 
@@ -10,11 +10,10 @@
 
 ## 🧩 About
 
-AI가 믿고 쓸 수 있는 데이터를 만드는 데이터 엔지니어입니다.  
-교육 서비스의 LLM API를 개발·운영했고, 공공데이터로 수집부터 검증까지 이어지는 파이프라인을 만들고 있습니다.
+교육 서비스의 LLM API를 개발하고 운영해 온 AI 서비스 개발자입니다.
 
-데이터가 맞는지 어떻게 검증할지, 어떤 데이터와 설명을 줘야 LLM이 정확히 답하는지에 관심이 있습니다.  
-요즘은 비정형 데이터 추출과 지식그래프를 공부하고 있습니다.
+AI와 사람이 같은 데이터를 믿고 쓸 수 있는 환경을 만드는 것이 목표입니다.  
+그래서 데이터가 어긋나지 않게 지키는 설계와, AI가 정확히 답하도록 데이터에 맥락을 더하는 방법을 공부하고 있습니다.
 
 ---
 
